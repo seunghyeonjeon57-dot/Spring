@@ -1,1 +1,2 @@
 팝콘
+release version
